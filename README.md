@@ -84,3 +84,11 @@ capacity scanner built on public AWS APIs (spot placement scores, spot price his
 instance-type offerings, on-demand pricing). Run
 `aoe-capacity find g6e.12xlarge --regions all` to get a ranked
 (region, instance, price) list. See [`tools/capacity/README.md`](tools/capacity/README.md).
+
+## Blueprint Generator
+
+[`tools/blueprintgen/`](tools/blueprintgen/) provides `aoe-blueprint`, which renders a
+validated registry entry into a deployable manifest — a plain vLLM `Deployment`+`Service`
+or an NVIDIA `DynamoGraphDeployment` CRD. Run
+`aoe-blueprint gen registry/models/qwen3-coder-30b.yaml --target vllm`. See
+[`tools/blueprintgen/README.md`](tools/blueprintgen/README.md).
