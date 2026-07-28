@@ -92,3 +92,14 @@ validated registry entry into a deployable manifest — a plain vLLM `Deployment
 or an NVIDIA `DynamoGraphDeployment` CRD. Run
 `aoe-blueprint gen registry/models/qwen3-coder-30b.yaml --target vllm`. See
 [`tools/blueprintgen/README.md`](tools/blueprintgen/README.md).
+
+## Agent Skills
+
+This repo ships four agent skills for deploying open models on EKS —
+[`deploy-model`](.claude/skills/deploy-model/SKILL.md),
+[`find-capacity`](.claude/skills/find-capacity/SKILL.md),
+[`benchmark-model`](.claude/skills/benchmark-model/SKILL.md), and
+[`troubleshoot-inference`](.claude/skills/troubleshoot-inference/SKILL.md) — available to
+Claude Code (`.claude/skills/`), Kiro (`.kiro/skills/`), and generic agents
+([`AGENTS.md`](AGENTS.md)). Ask "deploy qwen3-coder-30b" and the skill reads the
+registry, checks capacity, generates a blueprint, applies it, and verifies the endpoint.
