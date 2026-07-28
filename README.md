@@ -103,3 +103,11 @@ This repo ships four agent skills for deploying open models on EKS —
 Claude Code (`.claude/skills/`), Kiro (`.kiro/skills/`), and generic agents
 ([`AGENTS.md`](AGENTS.md)). Ask "deploy qwen3-coder-30b" and the skill reads the
 registry, checks capacity, generates a blueprint, applies it, and verifies the endpoint.
+
+## Per-Model Guides
+
+Generated deployment guides for each verified model live under
+[`website/docs/models/`](website/docs/models/) — for example
+[Qwen3 Coder 30B](website/docs/models/qwen3-coder-30b.md). Each guide is generated from
+its `registry/models/<name>.yaml` entry (verified fields only) and links to the exact
+`aoe-capacity` / `aoe-blueprint` commands to deploy it.
