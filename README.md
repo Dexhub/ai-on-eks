@@ -76,3 +76,11 @@ instance types, benchmarks, status). Entries validate against
 [`registry/schema.json`](registry/schema.json). Run `python -m registry.validate`
 to check every entry. Per-model deployment guides generated from these entries live
 under [`website/docs/models/`](website/docs/models/).
+
+## GPU Capacity Scanner
+
+[`tools/capacity/`](tools/capacity/) provides `aoe-capacity`, a cross-region GPU
+capacity scanner built on public AWS APIs (spot placement scores, spot price history,
+instance-type offerings, on-demand pricing). Run
+`aoe-capacity find g6e.12xlarge --regions all` to get a ranked
+(region, instance, price) list. See [`tools/capacity/README.md`](tools/capacity/README.md).
